@@ -2,8 +2,6 @@
 
 Run **Gemma 4 E2B (QAT Mobile)** fully in the browser with WebGPU — no server, no API calls. Weights download once from Hugging Face, cache in IndexedDB, and every token is produced on your GPU.
 
-This repo is a fork of the [webml-community Space](https://huggingface.co/spaces/webml-community/gemma-4-webgpu-kernels) with a **runtime fix for NVIDIA/Windows gibberish output** (see [NVIDIA-WINDOWS-GIBBERISH-FIX.md](NVIDIA-WINDOWS-GIBBERISH-FIX.md)).
-
 | | |
 |---|---|
 | Model | [`google/gemma-4-E2B-it-qat-mobile-transformers`](https://huggingface.co/google/gemma-4-E2B-it-qat-mobile-transformers) |
